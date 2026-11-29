@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>زهر — لعبة الزهر المصرية</title>
+<meta name="description" content="زهر: لعبة لودو مصرية واقعية. العب ضد الكمبيوتر أو مع أصحابك على نفس الموبايل، وتعمل بدون إنترنت.">
+<meta name="theme-color" content="#141013">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+<div class="table-glow"></div>
+
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-die" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="brand-text">
+        <h1>زهر</h1>
+        <p>لعبة الزهر المصرية</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="btnSound" class="icon-btn" type="button" aria-label="الصوت" title="الصوت">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z" fill="currentColor"/><path class="wave1" d="M15.5 8.6a4.6 4.6 0 0 1 0 6.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="wave2" d="M18.2 6.1a8.2 8.2 0 0 1 0 11.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="mute-line" d="M15 9l6 6M21 9l-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <button id="btnMenu" class="icon-btn hidden" type="button" aria-label="القائمة" title="القائمة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================= START ======================= -->
+    <section id="screenStart" class="screen">
+      <div class="hero">
+        <h2 class="hero-title">ارمي الزهر ووصّل قطعك البيت</h2>
+        <p class="hero-sub">لودو مصري بشكل حقيقي. العب لوحدك ضد الكمبيوتر، أو قسّم الموبايل مع أصحابك.</p>
+      </div>
+
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 190" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="ha-strip" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8a5a36"/><stop offset="55%" stop-color="#6b4227"/><stop offset="100%" stop-color="#3f2415"/>
+            </linearGradient>
+            <radialGradient id="ha-glow" cx="50%" cy="40%" r="60%">
+              <stop offset="0" stop-color="#FFC98A" stop-opacity=".35"/><stop offset="100%" stop-color="#FFC98A" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="ha-p-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F68585"/><stop offset="60%" stop-color="#D8383C"/><stop offset="100%" stop-color="#8E1D22"/></linearGradient>
+            <linearGradient id="ha-p-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FCFA9"/><stop offset="60%" stop-color="#12906F"/><stop offset="100%" stop-color="#0A5F49"/></linearGradient>
+            <linearGradient id="ha-p-yellow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD66B"/><stop offset="60%" stop-color="#E8A81C"/><stop offset="100%" stop-color="#9C6F06"/></linearGradient>
+            <linearGradient id="ha-p-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7AA6F5"/><stop offset="60%" stop-color="#2A62C9"/><stop offset="100%" stop-color="#163B85"/></linearGradient>
+            <linearGradient id="ha-dice" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset="55%" stop-color="#F2E7D2"/><stop offset="100%" stop-color="#D3BF9E"/></linearGradient>
+          </defs>
+          <rect x="0" y="0" width="420" height="190" rx="22" fill="url(#ha-glow)"/>
+          <rect x="18" y="126" width="384" height="34" rx="17" fill="url(#ha-strip)"/>
+          <rect x="18" y="126" width="384" height="10" rx="5" fill="#FFFFFF" opacity=".10"/>
+          <g opacity=".9">
+            <ellipse cx="112" cy="132" rx="26" ry="7" fill="#000" opacity=".45"/>
+            <path d="M96 130 C96 112 108 108 111 96 C104 90 101 84 101 78 A 11 11 0 0 1 123 78 C123 84 120 90 113 96 C116 108 128 112 128 130 Z" fill="url(#ha-p-red)"/>
+            <ellipse cx="107" cy="76" rx="3.4" ry="4.2" fill="#fff" opacity=".4"/>
+          </g>
+          <g opacity=".9">
+            <ellipse cx="176" cy="132" rx="26" ry="7" fill="#000" opacity=".45"/>
+            <path d="M160 130 C160 112 172 108 175 96 C168 90 165 84 165 78 A 11 11 0 0 1 187 78 C187 84 184 90 177 96 C180 108 192 112 192 130 Z" fill="url(#ha-p-green)"/>
+            <ellipse cx="171" cy="76" rx="3.4" ry="4.2" fill="#fff" opacity=".4"/>
+          </g>
+          <g opacity=".9">
+            <ellipse cx="240" cy="132" rx="26" ry="7" fill="#000" opacity=".45"/>
+            <path d="M224 130 C224 112 236 108 239 96 C232 90 229 84 229 78 A 11 11 0 0 1 251 78 C251 84 248 90 241 96 C244 108 256 112 256 130 Z" fill="url(#ha-p-yellow)"/>
+            <ellipse cx="235" cy="76" rx="3.4" ry="4.2" fill="#fff" opacity=".4"/>
+          </g>
+          <g opacity=".9">
+            <ellipse cx="304" cy="132" rx="26" ry="7" fill="#000" opacity=".45"/>
+            <path d="M288 130 C288 112 300 108 303 96 C296 90 293 84 293 78 A 11 11 0 0 1 315 78 C315 84 312 90 305 96 C308 108 320 112 320 130 Z" fill="url(#ha-p-blue)"/>
+            <ellipse cx="299" cy="76" rx="3.4" ry="4.2" fill="#fff" opacity=".4"/>
+          </g>
+          <g transform="translate(356 96) rotate(12)">
+            <rect x="-30" y="-30" width="60" height="60" rx="14" fill="url(#ha-dice)" stroke="#fff" stroke-opacity=".7" stroke-width="1.4"/>
+            <g fill="#2A1719">
+              <circle cx="-14" cy="-14" r="5"/><circle cx="14" cy="-14" r="5"/><circle cx="0" cy="0" r="5"/><circle cx="-14" cy="14" r="5"/><circle cx="14" cy="14" r="5"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <button id="resumeCard" class="mode-card resume-card hidden" type="button">
+        <span class="mode-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 1-7.4 5M4 4v5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="mode-body">
+          <strong>كمّل آخر لعبة</strong>
+          <small id="resumeSub">عندك لعبة مفتوحة</small>
+        </span>
+        <span class="mode-arrow" aria-hidden="true">‹</span>
+      </button>
+
+      <div class="modes">
+        <button class="mode-card is-primary" type="button" data-mode="bot">
+          <span class="mode-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="13" r="1.5" fill="currentColor"/><circle cx="15" cy="13" r="1.5" fill="currentColor"/><path d="M12 7V4M9 16.5h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/></svg>
+          </span>
+          <span class="mode-body">
+            <strong>العب ضد الكمبيوتر</strong>
+            <small>أنت و٣ خصوم — أسرع لعبة</small>
+          </span>
+          <span class="mode-arrow" aria-hidden="true">‹</span>
+        </button>
+
+        <button class="mode-card" type="button" data-mode="two">
+          <span class="mode-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="16.5" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.6 19c.5-3 2.8-4.6 5.4-4.6S14 16 14.5 19M14.5 15c2.3-.4 5 .8 5.6 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </span>
+          <span class="mode-body">
+            <strong>اتنين لاعبين</strong>
+            <small>موبايل واحد — دور ورا دور</small>
+          </span>
+          <span class="mode-arrow" aria-hidden="true">‹</span>
+        </button>
+
+        <button class="mode-card" type="button" data-mode="four">
+          <span class="mode-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="7" cy="7.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="16.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="16.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </span>
+          <span class="mode-body">
+            <strong>أربعة لاعبين</strong>
+            <small>كلكم على نفس الموبايل</small>
+          </span>
+          <span class="mode-arrow" aria-hidden="true">‹</span>
+        </button>
+      </div>
+
+      <button id="empireBtn" class="mode-card empire-card" type="button">
+        <span class="mode-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V20h16V10M3 10l2-6h14l2 6a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM10 20v-5h4v5"/></svg></span>
+        <span class="mode-body"><strong>مشروعي في مصر</strong><small id="empireSub">افتح أول محل</small></span>
+        <span class="mode-arrow" aria-hidden="true">‹</span>
+      </button>
+
+      <a id="dlApp" class="primary-btn dl-btn" href="../zahr.apk" download="zahr.apk">حمّل التطبيق للأندرويد (APK)</a>
+
+      <div class="start-note">
+        <span>اللعبة شغالة بدون إنترنت</span>
+        <span class="dot">•</span>
+        <span id="recordLine">أفضل نتيجة: —</span>
+      </div>
+      <div class="ver">زهر v1.4 · التطبيق بيتحدث لوحده</div>
+    </section>
+
+    <section id="screenEmpire" class="screen hidden">
+      <div class="em-head"><button id="emBack" class="ghost-btn" type="button">رجوع</button><h2>مشروعي في مصر</h2></div>
+      <div class="em-bank">
+        <div class="em-coins"><span>رصيدك</span><b><i class="coin"></i><span id="emCoins">0</span></b></div>
+        <div class="em-lv"><span>مستوى <b id="emLevel">1</b></span><div class="em-bar"><div id="emXp"></div></div><small id="emRate"></small></div>
+      </div>
+      <button id="emCollect" class="primary-btn em-collect" type="button">اجمع الأرباح: <i class="coin"></i><span id="emPending">0</span></button>
+      <div class="em-views"><button id="emVShops" class="on" type="button">محلاتي</button><button id="emVMarket" type="button">السوق (بيع وشراء)</button></div>
+      <div id="emShopView"><div id="emTabs" class="em-tabs"></div><div id="emShops" class="em-shops"></div></div>
+      <div id="emMarket" class="hidden"></div>
+      <p class="em-note">العملات جوه اللعبة بس، مش فلوس حقيقية. المحلات بتكسب وأنت أوفلاين (لحد ٨ ساعات).</p>
+    </section>
+
+    <!-- ======================= GAME ======================= -->
+    <section id="screenGame" class="screen hidden">
+      <div class="game-head">
+        <div id="turnChip" class="turn-chip"><span class="turn-dot"></span><span id="turnName">دورك</span></div>
+        <div class="head-actions">
+          <button id="btnRestart" class="ghost-btn" type="button">لعبة جديدة</button>
+        </div>
+      </div>
+
+      <div class="board-stage">
+        <div class="board-frame">
+          <svg id="board" viewBox="-26 -26 802 802" role="img" aria-label="لوحة زهر"></svg>
+        </div>
+      </div>
+
+
+      <div class="dock">
+        <div class="dock-msg" id="dockMsg">دورك — ارمي الزهر</div>
+        <div class="dock-row">
+          <button id="diceBtn" class="dice-btn" type="button" aria-label="ارمي الزهر">
+            <span id="diceFace" class="dice-face"></span>
+          </button>
+          <div class="dock-side">
+            <button id="btnUndo" class="ghost-btn hidden" type="button">تراجع</button>
+            <span class="hint" id="dockHint">دوس على الزهر</span>
+          </div>
+        </div>
+      </div>
+      <div id="playersRow" class="players-row"></div>
+    </section>
+  </main>
+</div>
+
+<div id="overlay" class="overlay hidden">
+  <div class="sheet" role="dialog" aria-modal="true">
+    <div class="sheet-crown" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><path d="M8 44 12 20l12 10 8-14 8 14 12-10 4 24z" fill="#F2C14E" stroke="#B98A24" stroke-width="2" stroke-linejoin="round"/><rect x="10" y="46" width="44" height="7" rx="3" fill="#E0A82E"/></svg>
+    </div>
+    <h2 id="ovTitle">مبروك!</h2>
+    <p id="ovText">كسبت اللعبة</p>
+    <div id="ovStats" class="ov-stats"></div>
+    <div class="sheet-actions">
+      <button id="ovEmpire" class="primary-btn gold" type="button">روح محلاتك</button>
+      <button id="ovAgain" class="primary-btn" type="button">لعبة جديدة</button>
+      <button id="ovHome" class="ghost-btn" type="button">القائمة الرئيسية</button>
+    </div>
+  </div>
+</div>
+
+<div id="menu" class="overlay hidden">
+  <div class="sheet sheet-small" role="dialog" aria-modal="true">
+    <h2>القائمة</h2>
+    <div class="sheet-actions">
+      <button id="menuResume" class="primary-btn" type="button">كمّل اللعب</button>
+      <button id="menuRestart" class="ghost-btn" type="button">لعبة جديدة</button>
+      <button id="menuHome" class="ghost-btn" type="button">الخروج للقائمة</button>
+    </div>
+  </div>
+</div>
+
+<script>
+if(/ZahrApp/.test(navigator.userAgent)){var d=document.getElementById("dlApp");if(d)d.style.display="none";}
+(function(){
+  function fit(){
+    var w=window.innerWidth, sw=Math.min(screen.width,screen.height), z=1;
+    // phone browser in "desktop site" mode: viewport is much wider than the real screen
+    if(w>520 && sw<=700 && (navigator.maxTouchPoints>0 || 'ontouchstart' in window)) z=Math.round(w/430*100)/100;
+    document.documentElement.style.setProperty('--z',z);
+    document.getElementById('app').style.zoom=z;
+  }
+  window.addEventListener('resize',fit);window.addEventListener('orientationchange',fit);fit();
+})();
+</script>
+<script src="empire.js?v=14"></script>
+<script src="game.js?v=14"></script>
+<script>
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    window.addEventListener('load', function () {
+      var had=!!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange',function(){ if(had) location.reload(); });
+      navigator.serviceWorker.register('sw.js?v=14').catch(function () {});
+    });
+  }
+</script>
+</body>
+</html>
